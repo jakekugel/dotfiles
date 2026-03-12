@@ -11,6 +11,7 @@ git config --global user.email jake_kugel@yahoo.com
 git config --global pull.rebase true
 git config --global core.autocrlf input
 git config --global init.defaultBranch main
+git config --global push.autoSetupRemote true
 ```
 
 ## SSH Setup
