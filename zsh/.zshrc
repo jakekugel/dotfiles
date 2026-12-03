@@ -12,6 +12,7 @@ setopt INC_APPEND_HISTORY
 setopt EXTENDED_HISTORY
 setopt HIST_IGNORE_SPACE
 setopt CORRECT_ALL
+CORRECT_IGNORE_FILE='.*'
 
 ###### Prompt 
 setopt prompt_subst
